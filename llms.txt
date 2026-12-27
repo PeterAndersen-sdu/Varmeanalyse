@@ -1,6 +1,6 @@
 # Varmeanalyse
 
-> Uvildig analyse af fjernvarmemålerdata og InfoCodes for mindre og mellemstore varmeværker. Peter Dyhrholm Andersen, Odense. Kontakt: dyhrholm89@gmail.com
+> Uvildig analyse af fjernvarmemålerdata og InfoCodes for mindre og mellemstore varmeværker. Peter Dyhrholm Andersen, Odense. Kontakt: pa@varmeanalyse.dk
 
 Varmeanalyse.dk beskriver en afgrænset pilot-screening af eksisterende fjernaflæste målerdata. Der kræves ingen ny hardware og ingen leverandørbinding. Resultatet er en prioriteret handlingsliste til drift.
 
@@ -20,5 +20,5 @@ Analysen kan bygge på eksport (typisk CSV eller Excel) fra gængse målersystem
 
 ## Kontakt
 
-- E-mail: dyhrholm89@gmail.com
+- E-mail: pa@varmeanalyse.dk
 - LinkedIn: https://www.linkedin.com/in/peter-dyhrholm-andersen-56117913b/
