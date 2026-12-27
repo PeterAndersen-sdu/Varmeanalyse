@@ -260,6 +260,13 @@ h3 {
   font-size: 1.15rem;
 }
 
+.hero-credentials {
+  margin: 0 0 1.15rem;
+  max-width: 40rem;
+  color: var(--ink-soft);
+  font-size: 0.98rem;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -520,17 +527,71 @@ h3 {
   overflow-wrap: anywhere;
 }
 
+.require-box {
+  max-width: 48rem;
+  padding: 1.35rem 1.3rem 1.2rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.require-box p,
+.require-box li {
+  color: var(--ink-soft);
+}
+
+.require-box p {
+  margin: 0 0 0.9rem;
+}
+
+.require-box ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.require-box li + li {
+  margin-top: 0.45rem;
+}
+
+#kraever {
+  scroll-margin-top: calc(var(--header-h) + 0.75rem);
+}
+
+.table-scroll-hint {
+  display: none;
+  margin: 0 0 0.7rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
 .table-wrap {
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--card);
 }
 
+.table-wrap:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
-  min-width: 760px;
+  min-width: 1180px;
+}
+
+caption.table-caption {
+  caption-side: top;
+  padding: 0.85rem 0.95rem 0.7rem;
+  text-align: left;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
 }
 
 th,
@@ -546,6 +607,20 @@ th {
   color: #f4f1ea;
   font-size: 0.88rem;
   font-weight: 650;
+}
+
+td.num,
+th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.table-note {
+  margin: 0.9rem 0 0;
+  max-width: 48rem;
+  color: var(--ink-soft);
+  font-size: 0.98rem;
 }
 
 tr:last-child td {
@@ -690,6 +765,14 @@ tr:last-child td {
   .faq details p {
     padding-left: 1rem;
     padding-right: 1rem;
+  }
+
+  .table-scroll-hint {
+    display: block;
+  }
+
+  .table-wrap {
+    margin-inline: -0.15rem;
   }
 
   .footer-bottom {

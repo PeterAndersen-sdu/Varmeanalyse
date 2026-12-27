@@ -69,7 +69,7 @@
             "name": "Hvilke målere og dataformater kan analyseres?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Eksport (typisk CSV eller Excel) fra gængse systemer som Kamstrup, Diehl, Brunata eller blandede målere med 12 måneders time- eller døgndata samt eventuelle InfoCodes/alarmer. Ingen ny hardware eller softwarelicens."
+              "text": "Eksport (typisk CSV eller Excel) fra de portaler, værket allerede bruger, fx Kamstrup READy, E|Forsyning eller Brunata Online, med 12 måneders time- eller døgndata samt eventuelle InfoCodes/alarmer. Ingen ny hardware eller softwarelicens."
             }
           },
           {
@@ -85,7 +85,7 @@
             "name": "Hvad får driftsfolkene ud af en pilot-screening?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "En prioriteret top-30/top-50 besøgsliste i Excel/CSV, en kort PDF-rapport med sandsynlig fejltype pr. installation og udkast til kundebreve. Prisindikation for varmeværk-piloten er fra 15.000 kr. ekskl. moms afhængigt af antal målere og dataformat."
+              "text": "En prioriteret top-30/top-50 handlings- og opfølgningsliste i Excel/CSV, en kort PDF-rapport med sandsynlig fejltype pr. installation og udkast til kundebreve. Listen skelner mellem måler- og InfoCode-tjek, som er værkets opgave, og fejl på kundens sekundærside, som følges op med kundekontakt, brev, rådgivning eller kundens egen VVS'er. Prisindikation for varmeværk-piloten er fra 15.000 kr. ekskl. moms afhængigt af antal målere og dataformat."
             }
           },
           {
@@ -102,6 +102,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Ja. Ud over varmeværker tilbydes uvildig gennemgang af målerdata og varmecentral for boligforeninger og større ejendomme ved dårlig afkøling eller motivationstarif samt stikprøve- og funktionskontrol af nye fjernvarmeunits efter BR18 § 391."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Hvordan overføres og håndteres data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Data overføres via sikker filoverførsel, ikke almindelig mail. Data slettes efter afsluttet pilot. Ved behov kan der indgås en kort fortroligheds- eller databehandleraftale."
             }
           }
         ]
@@ -148,22 +156,39 @@
         </div>
         <div class="deliverables">
           <article class="deliverable">
-            <h3>Prioriteret handlingsliste (Excel/CSV + kort PDF-rapport)</h3>
-            <p>De 30–50 installationer med størst dokumenteret fejl- eller afkølingspotentiale, rangordnet efter forventet effekt.</p>
+            <h3>Prioriteret handlings- og opfølgningsliste (Excel/CSV + kort PDF-rapport)</h3>
+            <p>De 30–50 installationer med størst dokumenteret fejl- eller afkølingspotentiale, rangordnet efter årsforbrug, volumen-vægtet returtemperatur og mervolumen — altså efter drifts- og pumpegevinst.</p>
           </article>
           <article class="deliverable">
             <h3>Sandsynlig årsag og næste skridt</h3>
-            <p>Tydelig adskillelse mellem fejl i måler/sensor (InfoCodes), fejl i varmt brugsvand, regulerings-/shuntfejl og generel manglende indregulering.</p>
+            <p>Tydelig adskillelse mellem fejl i måler/sensor (InfoCodes), som værket selv tjekker, og fejl på kundens sekundærside: varmt brugsvand, regulerings-/shuntfejl og manglende indregulering.</p>
           </article>
           <article class="deliverable">
             <h3>Klar til forbrugerkontakt</h3>
-            <p>Enkle, forståelige brevskabeloner, så kontakten til forbrugerne opleves som hjælp frem for en løftet pegefinger.</p>
+            <p>Enkle, forståelige brevskabeloner, så kontakten til forbrugerne opleves som hjælp frem for en løftet pegefinger. Fejl på sekundærsiden følges op med kundekontakt, brev, rådgivning eller kundens egen VVS'er.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section class="section section-alt" id="kraever">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Hvad kræver det af jer?</h2>
+          <p class="lead">Pilot-screeningen bygger på data, værket allerede har. Arbejdet hos jer er afgrænset.</p>
+        </div>
+        <div class="require-box">
+          <p>I eksporterer 12 måneders time- eller døgndata og eventuelle InfoCodes fra de portaler, værket faktisk bruger — fx Kamstrup READy, E|Forsyning eller Brunata Online. Det er typisk omkring 1 times arbejde med dataudtræk.</p>
+          <ul>
+            <li>Levering sker inden for ca. 2 uger efter, at data er modtaget.</li>
+            <li>Et 45–60 minutters online gennemgangsmøde af de øverste 10–15 sager er inkluderet.</li>
+            <li>Måler- og InfoCode-tjek er værkets opgave. Fejl på kundens sekundærside følges op med kundekontakt, brev, rådgivning eller kundens egen VVS'er.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
       <div class="wrap">
         <div class="price-box">
           <div>
@@ -178,19 +203,24 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-alt">
       <div class="wrap">
         <div class="section-head">
           <h2>Eksempel på prioriteringsliste</h2>
           <p class="example-label">Fiktive eksempeldata til illustration</p>
-          <p class="lead">Tabellen viser, hvordan en prioriteret liste kan se ud. Anlæggene og observationerne er opdigtede og stammer ikke fra et rigtigt værk.</p>
+          <p class="lead">Tabellen viser, hvordan en prioriteret handlings- og opfølgningsliste kan se ud. Anlæggene, observationerne og tallene er opdigtede og stammer ikke fra et rigtigt værk.</p>
         </div>
-        <div class="table-wrap">
+        <p class="table-scroll-hint">Tabellen kan scrolles vandret på små skærme.</p>
+        <div class="table-wrap" tabindex="0" aria-label="Fiktiv eksempeltabel, kan scrolles vandret">
           <table>
+            <caption class="table-caption">Fiktive eksempeldata til illustration. Rangeringen følger årsforbrug, volumen-vægtet returtemperatur og mervolumen.</caption>
             <thead>
               <tr>
                 <th scope="col">Prioritet</th>
                 <th scope="col">Anlæg / type</th>
+                <th class="num" scope="col">Årsforbrug (MWh)</th>
+                <th class="num" scope="col">Volumen-vægtet returtemperatur (°C)</th>
+                <th class="num" scope="col">Mervolumen (m³/år ift. mål-ΔT)</th>
                 <th scope="col">Observation i data</th>
                 <th scope="col">Sandsynlig årsag</th>
                 <th scope="col">Anbefalet skridt</th>
@@ -199,32 +229,52 @@
             <tbody>
               <tr>
                 <td>1</td>
-                <td>Etageejendom (eksempel)</td>
+                <td>Etageejendom, ca. 40 boliger (eksempel)</td>
+                <td class="num">420</td>
+                <td class="num">53</td>
+                <td class="num">8.700</td>
                 <td>Høj retur om sommeren + konstant flow</td>
-                <td>Defekt varmtvandsveksler / cirkulation</td>
-                <td>Teknisk gennemgang i varmecentral</td>
+                <td>Defekt varmtvandsveksler / cirkulation på sekundærsiden</td>
+                <td>Brev og rådgivning til ejer; fejl rettes af ejers VVS'er</td>
               </tr>
               <tr>
                 <td>2</td>
-                <td>Nyere rækkehus (eksempel)</td>
+                <td>Skole / institution (eksempel)</td>
+                <td class="num">190</td>
+                <td class="num">50</td>
+                <td class="num">2.800</td>
                 <td>Høj retur i fyringssæson, lav ΔT</td>
-                <td>Manglende indregulering / for højt flow</td>
-                <td>Brev til kunde + tjek af forindstilling</td>
+                <td>Manglende indregulering på sekundærsiden</td>
+                <td>Brev til kunde med anbefaling om indregulering</td>
               </tr>
               <tr>
                 <td>3</td>
                 <td>Parcelhus (eksempel)</td>
+                <td class="num">17</td>
+                <td class="num">57</td>
+                <td class="num">560</td>
+                <td>Højere retur end række 2, men lille volumen</td>
+                <td>For højt flow / manglende indregulering</td>
+                <td>Brev til kunde; opfølgning hos kundens VVS'er ved behov</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Parcelhus (eksempel)</td>
+                <td class="num">18</td>
+                <td class="num">42</td>
+                <td class="num">—</td>
                 <td>Gentagne temperatur-/flow-InfoCodes</td>
                 <td>Sensor- eller målerfejl</td>
-                <td>Kontrol af måler før kundekontakt</td>
+                <td>Værkets måler- og InfoCode-tjek før kundekontakt</td>
               </tr>
             </tbody>
           </table>
         </div>
+        <p class="table-note">Række 3 har den højeste volumen-vægtede returtemperatur, men rangeres lavere end etageejendommen og skolen, fordi mervolumen og dermed pumpe- og driftsgevinsten er mindre. Mervolumen for række 4 er ikke angivet, fordi målerdata kan være upålidelige ved InfoCodes. Alle tal er fiktive eksempeldata til illustration.</p>
       </div>
     </section>
 
-    <section class="section section-alt" id="faq">
+    <section class="section" id="faq">
       <div class="wrap">
         <div class="section-head">
           <h2>Ofte stillede spørgsmål</h2>
@@ -232,7 +282,7 @@
         <div class="faq">
           <details>
             <summary>Hvilke målere og dataformater kan analyseres?</summary>
-            <p>Eksport (typisk CSV eller Excel) fra gængse systemer som Kamstrup, Diehl, Brunata eller blandede målere med 12 måneders time- eller døgndata samt eventuelle InfoCodes/alarmer. Ingen ny hardware eller softwarelicens.</p>
+            <p>Eksport (typisk CSV eller Excel) fra de portaler, værket allerede bruger, fx Kamstrup READy, E|Forsyning eller Brunata Online, med 12 måneders time- eller døgndata samt eventuelle InfoCodes/alarmer. Ingen ny hardware eller softwarelicens.</p>
           </details>
           <details>
             <summary>Skal vi dele personoplysninger om forbrugerne?</summary>
@@ -240,7 +290,7 @@
           </details>
           <details>
             <summary>Hvad får driftsfolkene ud af en pilot-screening?</summary>
-            <p>En prioriteret top-30/top-50 besøgsliste i Excel/CSV, en kort PDF-rapport med sandsynlig fejltype pr. installation og udkast til kundebreve. Prisindikation for varmeværk-piloten er fra 15.000 kr. ekskl. moms afhængigt af antal målere og dataformat.</p>
+            <p>En prioriteret top-30/top-50 handlings- og opfølgningsliste i Excel/CSV, en kort PDF-rapport med sandsynlig fejltype pr. installation og udkast til kundebreve. Listen skelner mellem måler- og InfoCode-tjek, som er værkets opgave, og fejl på kundens sekundærside, som følges op med kundekontakt, brev, rådgivning eller kundens egen VVS'er. Prisindikation for varmeværk-piloten er fra 15.000 kr. ekskl. moms afhængigt af antal målere og dataformat.</p>
           </details>
           <details>
             <summary>Hvorfor kombinere returtemperatur og InfoCodes?</summary>
@@ -249,6 +299,10 @@
           <details>
             <summary>Hjælper du også boligforeninger eller ved nybyggeri?</summary>
             <p>Ja. Ud over varmeværker tilbydes uvildig gennemgang af målerdata og varmecentral for boligforeninger og større ejendomme ved dårlig afkøling eller motivationstarif samt stikprøve- og funktionskontrol af nye fjernvarmeunits efter BR18 § 391.</p>
+          </details>
+          <details>
+            <summary>Hvordan overføres og håndteres data?</summary>
+            <p>Data overføres via sikker filoverførsel, ikke almindelig mail. Data slettes efter afsluttet pilot. Ved behov kan der indgås en kort fortroligheds- eller databehandleraftale.</p>
           </details>
         </div>
       </div>
