@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sådan ser en screening ud – Varmeanalyse</title>
-  <meta name="description" content="Hvad et varmeværk modtager efter en pilot-screening: prioriteret handlingsliste, sandsynlig årsag og brevskabeloner. Eksempeltabellen er fiktive eksempeldata til illustration.">
+  <title>Sådan ser en screening ud – returtemperatur og InfoCodes</title>
+  <meta name="description" content="Leverance efter pilot-screening for varmeværker: prioriteret liste, returtemperatur, afkøling og InfoCodes. Tabellen er fiktive eksempeldata til illustration.">
   <meta name="author" content="Peter Dyhrholm Andersen">
   <link rel="canonical" href="https://varmeanalyse.dk/screening/">
-  <meta property="og:title" content="Sådan ser en screening ud – Varmeanalyse">
-  <meta property="og:description" content="Leverancen efter en afgrænset pilot-screening for mindre og mellemstore varmeværker. Eksempeltabellen er fiktive eksempeldata til illustration.">
+  <meta property="og:title" content="Sådan ser en screening ud – returtemperatur og InfoCodes">
+  <meta property="og:description" content="Leverance efter pilot-screening for varmeværker: prioriteret liste, returtemperatur, afkøling og InfoCodes. Tabellen er fiktive eksempeldata til illustration.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://varmeanalyse.dk/screening/">
   <meta property="og:locale" content="da_DK">
@@ -22,20 +22,91 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Sådan ser en screening ud",
-    "url": "https://varmeanalyse.dk/screening/",
-    "inLanguage": "da-DK",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": "Varmeanalyse",
-      "url": "https://varmeanalyse.dk/"
-    },
-    "about": {
-      "@type": "ProfessionalService",
-      "name": "Varmeanalyse",
-      "url": "https://varmeanalyse.dk/"
-    }
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://varmeanalyse.dk/screening/#webpage",
+        "name": "Sådan ser en screening ud",
+        "url": "https://varmeanalyse.dk/screening/",
+        "inLanguage": "da-DK",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Varmeanalyse",
+          "url": "https://varmeanalyse.dk/"
+        },
+        "about": {
+          "@type": "ProfessionalService",
+          "name": "Varmeanalyse",
+          "url": "https://varmeanalyse.dk/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://varmeanalyse.dk/screening/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Forside",
+            "item": "https://varmeanalyse.dk/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sådan ser en screening ud",
+            "item": "https://varmeanalyse.dk/screening/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://varmeanalyse.dk/screening/#faq",
+        "url": "https://varmeanalyse.dk/screening/",
+        "inLanguage": "da-DK",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Hvilke målere og dataformater kan analyseres?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Eksport (typisk CSV eller Excel) fra gængse systemer som Kamstrup, Diehl, Brunata eller blandede målere med 12 måneders time- eller døgndata samt eventuelle InfoCodes/alarmer. Ingen ny hardware eller softwarelicens."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Skal vi dele personoplysninger om forbrugerne?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nej. Analysen kan gennemføres på pseudonymiserede måler- eller installations-id'er, så kun varmeværket selv kobler den prioriterede liste til adresser og navne."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Hvad får driftsfolkene ud af en pilot-screening?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En prioriteret top-30/top-50 besøgsliste i Excel/CSV, en kort PDF-rapport med sandsynlig fejltype pr. installation og udkast til kundebreve. Prisindikation for varmeværk-piloten er fra 15.000 kr. ekskl. moms afhængigt af antal målere og dataformat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Hvorfor kombinere returtemperatur og InfoCodes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kombinationen hjælper med at skelne mellem fejl i kundeanlægget (fx bypass, varmtvandsfejl eller manglende indregulering) og fejl i selve måleren eller følerne, så driftsfolkene bruger tiden på de rigtige besøg."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Hjælper du også boligforeninger eller ved nybyggeri?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Ud over varmeværker tilbydes uvildig gennemgang af målerdata og varmecentral for boligforeninger og større ejendomme ved dårlig afkøling eller motivationstarif samt stikprøve- og funktionskontrol af nye fjernvarmeunits efter BR18 § 391."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -149,6 +220,36 @@
               </tr>
             </tbody>
           </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Ofte stillede spørgsmål</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Hvilke målere og dataformater kan analyseres?</summary>
+            <p>Eksport (typisk CSV eller Excel) fra gængse systemer som Kamstrup, Diehl, Brunata eller blandede målere med 12 måneders time- eller døgndata samt eventuelle InfoCodes/alarmer. Ingen ny hardware eller softwarelicens.</p>
+          </details>
+          <details>
+            <summary>Skal vi dele personoplysninger om forbrugerne?</summary>
+            <p>Nej. Analysen kan gennemføres på pseudonymiserede måler- eller installations-id'er, så kun varmeværket selv kobler den prioriterede liste til adresser og navne.</p>
+          </details>
+          <details>
+            <summary>Hvad får driftsfolkene ud af en pilot-screening?</summary>
+            <p>En prioriteret top-30/top-50 besøgsliste i Excel/CSV, en kort PDF-rapport med sandsynlig fejltype pr. installation og udkast til kundebreve. Prisindikation for varmeværk-piloten er fra 15.000 kr. ekskl. moms afhængigt af antal målere og dataformat.</p>
+          </details>
+          <details>
+            <summary>Hvorfor kombinere returtemperatur og InfoCodes?</summary>
+            <p>Kombinationen hjælper med at skelne mellem fejl i kundeanlægget (fx bypass, varmtvandsfejl eller manglende indregulering) og fejl i selve måleren eller følerne, så driftsfolkene bruger tiden på de rigtige besøg.</p>
+          </details>
+          <details>
+            <summary>Hjælper du også boligforeninger eller ved nybyggeri?</summary>
+            <p>Ja. Ud over varmeværker tilbydes uvildig gennemgang af målerdata og varmecentral for boligforeninger og større ejendomme ved dårlig afkøling eller motivationstarif samt stikprøve- og funktionskontrol af nye fjernvarmeunits efter BR18 § 391.</p>
+          </details>
         </div>
       </div>
     </section>

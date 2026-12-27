@@ -11,8 +11,12 @@ Prisindikation gælder kun varmeværk-piloten: fra 15.000 kr. ekskl. moms, afhæ
 ## Sider
 
 - [Forside](https://varmeanalyse.dk/): Screening af fejlbehæftede varmeinstallationer ud fra eksisterende målerdata
-- [Sådan ser en screening ud](https://varmeanalyse.dk/screening/): Leverance, fiktiv eksempeltabel og prisindikation for varmeværk-piloten
+- [Sådan ser en screening ud](https://varmeanalyse.dk/screening/): Leverance, fiktiv eksempeltabel, prisindikation for varmeværk-piloten og ofte stillede spørgsmål om dataformater, pseudonymisering, returtemperatur, InfoCodes, boligforeninger og BR18 § 391
 - [Om mig](https://varmeanalyse.dk/om/): Faglig profil for Peter Dyhrholm Andersen
+
+## Ofte stillede spørgsmål
+
+Analysen kan bygge på eksport (typisk CSV eller Excel) fra gængse målersystemer med 12 måneders time- eller døgndata og eventuelle InfoCodes. Den kan gennemføres på pseudonymiserede måler- eller installations-id'er, så kun varmeværket kobler listen til adresser og navne. Returtemperatur og InfoCodes bruges sammen til at skelne fejl i kundeanlægget fra fejl i måler eller følere. Prisindikationen fra 15.000 kr. ekskl. moms gælder kun varmeværk-piloten.
 
 ## Kontakt
 
