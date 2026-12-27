@@ -98,6 +98,10 @@ a:hover {
   margin-inline: auto;
 }
 
+.wrap-wide {
+  width: min(1280px, calc(100% - 2.5rem));
+}
+
 .site-header {
   position: sticky;
   top: 0;
@@ -245,6 +249,10 @@ h1 {
   max-width: 16ch;
 }
 
+.hero h1 {
+  max-width: 24ch;
+}
+
 h2 {
   font-size: clamp(1.55rem, 2.4vw, 2.05rem);
 }
@@ -258,6 +266,13 @@ h3 {
   max-width: 42rem;
   color: var(--ink-soft);
   font-size: 1.15rem;
+}
+
+.hero-credentials {
+  margin: 0 0 1.15rem;
+  max-width: 40rem;
+  color: var(--ink-soft);
+  font-size: 0.98rem;
 }
 
 .hero-actions {
@@ -520,22 +535,65 @@ h3 {
   overflow-wrap: anywhere;
 }
 
+.require-box {
+  max-width: 48rem;
+  padding: 1.35rem 1.3rem 1.2rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.require-box p,
+.require-box li {
+  color: var(--ink-soft);
+}
+
+.require-box p {
+  margin: 0 0 0.9rem;
+}
+
+.require-box ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.require-box li + li {
+  margin-top: 0.45rem;
+}
+
+#kraever {
+  scroll-margin-top: calc(var(--header-h) + 0.75rem);
+}
+
+.table-scroll-hint {
+  margin: 0 0 0.7rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
 .table-wrap {
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--card);
 }
 
+.table-wrap:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
-  min-width: 760px;
+  min-width: 1080px;
 }
 
 th,
 td {
-  padding: 0.9rem 0.95rem;
+  padding: 0.8rem 0.75rem;
   text-align: left;
   vertical-align: top;
   border-bottom: 1px solid var(--line);
@@ -544,8 +602,30 @@ td {
 th {
   background: var(--slate);
   color: #f4f1ea;
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   font-weight: 650;
+  white-space: normal;
+}
+
+td.num,
+th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+th.num {
+  white-space: normal;
+}
+
+td.num {
+  white-space: nowrap;
+}
+
+.table-note {
+  margin: 0.9rem 0 0;
+  max-width: 48rem;
+  color: var(--ink-soft);
+  font-size: 0.98rem;
 }
 
 tr:last-child td {
@@ -638,6 +718,24 @@ tr:last-child td {
   padding: 5rem 0 6rem;
 }
 
+@media (min-width: 1200px) {
+  .wrap-wide table {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 1199px) {
+  .table-scroll-hint {
+    display: block;
+  }
+}
+
+@media (min-width: 1200px) {
+  .table-scroll-hint {
+    display: none;
+  }
+}
+
 @media (max-width: 839px) {
   .nav-toggle {
     display: inline-block;
@@ -690,6 +788,10 @@ tr:last-child td {
   .faq details p {
     padding-left: 1rem;
     padding-right: 1rem;
+  }
+
+  .table-wrap {
+    margin-inline: -0.15rem;
   }
 
   .footer-bottom {
