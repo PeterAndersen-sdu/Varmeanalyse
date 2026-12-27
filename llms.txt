@@ -1,0 +1,20 @@
+# Varmeanalyse
+
+> Uvildig analyse af fjernvarmemålerdata og InfoCodes for mindre og mellemstore varmeværker. Peter Dyhrholm Andersen, Odense. Kontakt: dyhrholm89@gmail.com
+
+Varmeanalyse.dk beskriver en afgrænset pilot-screening af eksisterende fjernaflæste målerdata. Der kræves ingen ny hardware og ingen leverandørbinding. Resultatet er en prioriteret handlingsliste til drift.
+
+Peter Dyhrholm Andersen har arbejdet med fjernvarme og bygningers varmeanlæg i praksis siden 2017. Han læser i øjeblikket sidste del af kandidaten i Energisystemer på Syddansk Universitet (forventet færdig sommer 2027). Der vises ingen kundecases, referencer eller rigtige målertal. Eksempeltabellen på /screening/ er fiktive eksempeldata til illustration.
+
+Prisindikation gælder kun varmeværk-piloten: fra 15.000 kr. ekskl. moms, afhængigt af antal målere og dataformat. Prisen gælder ikke boligforeninger eller nybyggeri.
+
+## Sider
+
+- [Forside](https://varmeanalyse.dk/): Screening af fejlbehæftede varmeinstallationer ud fra eksisterende målerdata
+- [Sådan ser en screening ud](https://varmeanalyse.dk/screening/): Leverance, fiktiv eksempeltabel og prisindikation for varmeværk-piloten
+- [Om mig](https://varmeanalyse.dk/om/): Faglig profil for Peter Dyhrholm Andersen
+
+## Kontakt
+
+- E-mail: dyhrholm89@gmail.com
+- LinkedIn: https://www.linkedin.com/in/peter-dyhrholm-andersen-56117913b/
